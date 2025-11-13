@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "638327155807",
+    "project_id": "appauthfirebase-c2b52",
+    "storage_bucket": "appauthfirebase-c2b52.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638327155807:android:8a63f8701746af4195bfea",
+        "android_client_info": {
+          "package_name": "br.unisanta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIieG9B4A2wmdEcWfedfP4OLp4HVKJzeo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638327155807:android:5b0d3dd95ce9094c95bfea",
+        "android_client_info": {
+          "package_name": "unisanta.br.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIieG9B4A2wmdEcWfedfP4OLp4HVKJzeo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

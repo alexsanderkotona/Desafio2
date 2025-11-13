@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_toStartOf="@+id/iv_edit_password"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="16dp">
+
+        <TextView
+            android:id="@+id/tv_user_nome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="usuario@exemplo.com" />
+
+        <TextView
+            android:id="@+id/tv_user_consulta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            tools:text="UID: abcdef123456" />
+
+    </LinearLayout>
+
+    <!-- ÍCONE NOVO PARA EDITAR A SENHA -->
+    <ImageView
+        android:id="@+id/iv_edit_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@android:drawable/ic_menu_edit"
+        app:tint="@color/black"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:contentDescription="Editar Senha"
+        android:padding="8dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless"/>
+
+</RelativeLayout>
